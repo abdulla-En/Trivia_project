@@ -1,0 +1,84 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "text": "What is the capital of France?",
+      "category": "Geography",
+      "difficulty": "Easy",
+      "choices": ["Paris", "London", "Berlin", "Madrid"],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "q2",
+      "text": "What is the largest planet in our solar system?",
+      "category": "Science",
+      "difficulty": "Easy",
+      "choices": ["Saturn", "Jupiter", "Neptune", "Uranus"],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "q3",
+      "text": "In what year did World War II end?",
+      "category": "History",
+      "difficulty": "Medium",
+      "choices": ["1943", "1944", "1945", "1946"],
+      "correctAnswer": "C"
+    },
+    {
+      "id": "q4",
+      "text": "What is the chemical symbol for Gold?",
+      "category": "Science",
+      "difficulty": "Medium",
+      "choices": ["Go", "Gd", "Au", "Ag"],
+      "correctAnswer": "C"
+    },
+    {
+      "id": "q5",
+      "text": "Which country is home to the kangaroo?",
+      "category": "Geography",
+      "difficulty": "Easy",
+      "choices": ["New Zealand", "Australia", "South Africa", "Brazil"],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "q6",
+      "text": "What is the smallest country in the world by area?",
+      "category": "Geography",
+      "difficulty": "Hard",
+      "choices": ["Monaco", "Liechtenstein", "Vatican City", "San Marino"],
+      "correctAnswer": "C"
+    },
+    {
+      "id": "q7",
+      "text": "Who wrote 'Romeo and Juliet'?",
+      "category": "Literature",
+      "difficulty": "Easy",
+      "choices": ["Jane Austen", "William Shakespeare", "Charles Dickens", "Mark Twain"],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "q8",
+      "text": "What is the speed of light in vacuum?",
+      "category": "Science",
+      "difficulty": "Hard",
+      "choices": ["300,000 km/s", "150,000 km/s", "450,000 km/s", "600,000 km/s"],
+      "correctAnswer": "A"
+    },
+    {
+      "id": "q9",
+      "text": "Which team won the FIFA World Cup in 2018?",
+      "category": "Sports",
+      "difficulty": "Medium",
+      "choices": ["Germany", "France", "Brazil", "Argentina"],
+      "correctAnswer": "B"
+    },
+    {
+      "id": "q10",
+      "text": "What is the most spoken language in the world by native speakers?",
+      "category": "Geography",
+      "difficulty": "Medium",
+      "choices": ["English", "Spanish", "Mandarin Chinese", "Hindi"],
+      "correctAnswer": "C"
+    }
+  ]
+}
